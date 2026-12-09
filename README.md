@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/anitilo-logo.png" alt="Anitilo" width="96" height="96">
+  <img src="assets/logo.png" alt="Anitilo" width="96" height="96">
 </p>
 
 <h1 align="center">Anitilo MCP server</h1>

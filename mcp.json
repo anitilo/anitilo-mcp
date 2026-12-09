@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "anitilo": {
+      "url": "https://api.anitilo.ai/mcp"
+    }
+  }
+}

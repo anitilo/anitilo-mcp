@@ -1,0 +1,15 @@
+{
+  "name": "anitilo",
+  "displayName": "Anitilo",
+  "version": "1.0.0",
+  "description": "Set up and run the AI support and sales agent on your website: import your pages, test answers, fix unanswered questions, and read conversations and leads.",
+  "author": {
+    "name": "Anitilo",
+    "email": "help@anitilo.ai"
+  },
+  "homepage": "https://anitilo.ai/ai-apps",
+  "repository": "https://github.com/anitilo/anitilo-mcp",
+  "license": "MIT",
+  "keywords": ["mcp", "customer-support", "chatbot", "ai-agent", "website", "sales"],
+  "logo": "assets/logo.png"
+}
