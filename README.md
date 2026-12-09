@@ -46,8 +46,8 @@ Anitilo once in the organization's connector settings and each person connects t
 
 ### Cursor
 
-[Add to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=anitilo&config=eyJ1cmwiOiJodHRwczovL2FwaS5hbml0aWxvLmFpL21jcCJ9),
-then choose Connect next to anitilo in Cursor's MCP settings and sign in. Or add it to `~/.cursor/mcp.json`:
+Use the one-click Add to Cursor button on [anitilo.ai/ai-apps](https://anitilo.ai/ai-apps#apps), then choose
+Connect next to anitilo in Cursor's MCP settings and sign in. Or add it to `~/.cursor/mcp.json`:
 
 ```json
 {
@@ -59,8 +59,7 @@ then choose Connect next to anitilo in Cursor's MCP settings and sign in. Or add
 
 ### VS Code
 
-[Add to VS Code](vscode:mcp/install?%7B%22name%22%3A%22anitilo%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapi.anitilo.ai%2Fmcp%22%7D),
-then start the anitilo server when VS Code offers it and sign in.
+Use the one-click Add to VS Code button on [anitilo.ai/ai-apps](https://anitilo.ai/ai-apps#apps), then start the anitilo server when VS Code offers it and sign in.
 
 ### Claude Code
 
