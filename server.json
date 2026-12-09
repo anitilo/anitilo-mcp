@@ -3,8 +3,12 @@
   "name": "ai.anitilo/anitilo",
   "title": "Anitilo",
   "description": "Set up and run the AI support and sales Agents on your website, and fix what they could not answer.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://anitilo.ai/ai-apps",
+  "repository": {
+    "url": "https://github.com/anitilo/anitilo-mcp",
+    "source": "github"
+  },
   "remotes": [
     {
       "type": "streamable-http",
