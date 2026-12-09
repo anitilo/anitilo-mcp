@@ -1,0 +1,9 @@
+{
+  "name": "anitilo",
+  "version": "1.0.0",
+  "mcpServers": {
+    "anitilo": {
+      "httpUrl": "https://api.anitilo.ai/mcp"
+    }
+  }
+}
